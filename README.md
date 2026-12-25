@@ -1,6 +1,6 @@
 # 🎯 NeurasGuns
 
-Оружие с 3D-моделями от первого лица для Minecraft Paper. Шесть видов оружия, прицеливание и перезарядка.
+Оружие с 3D-моделями от первого лица для Minecraft Paper 1.21.11. Шесть видов оружия, прицеливание и перезарядка.
 
 [⬇️ Скачать NeurasGuns.jar](https://github.com/TryXanter/NeurasGuns/releases/download/v1.0.0/NeurasGuns.jar)
 
@@ -10,7 +10,7 @@
 2. Скачайте `NeurasGuns.jar` и поместите его в папку `plugins`.
 3. Запустите сервер.
 
-Сборка использует Java 21 и Paper API 1.21.4.
+Версия сервера — **Paper 1.21.11**. Требуется Java 21.
 
 ## 🎮 Команды
 
